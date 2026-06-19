@@ -4,8 +4,8 @@ function Logo() {
     <div className="logo">
     <span className="logo-orbita">React</span>
     <div>
-   <strong>Primeiro Site</strong>
-   <small>componentes e CSS</small>
+   <strong>Pure Skin</strong>
+   <small>Produtos de Skincare</small>
    </div>
     </div>
 )

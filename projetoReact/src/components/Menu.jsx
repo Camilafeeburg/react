@@ -1,6 +1,6 @@
 function Menu({ paginaAtiva, aoMudarPagina }) {
     // A lista evita repetir manualmente quatro botões quase iguais.
-const paginas = ['Home', 'Empresa', 'Produtos', 'Contato']
+const paginas = ['Home', 'Cuidados', 'Produtos', 'Contato']
     
  return (
 <nav className="menu" aria-label="Menu principal">

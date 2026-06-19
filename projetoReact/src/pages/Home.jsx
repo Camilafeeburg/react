@@ -8,9 +8,8 @@ import Container from '../components/Container.jsx'
  <Container>
  <Hero />
  <SecaoTexto
- titulo="Aprendizado por construção"
- texto="Nesta página, os componentes são combinados para formar uma tela completa. A Home usa
- Hero, seção de texto e galeria para demonstrar composição em React."
+ titulo="Por que investir em uma rotina de skincare?"
+ texto="Uma rotina de cuidados adequada ajuda a manter a pele saudável, hidratada e protegida contra os danos do dia a dia. Com os produtos certos, é possível prevenir imperfeições e realçar a beleza natural da sua pele."
  />
  <Galeria />
  </Container>

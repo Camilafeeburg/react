@@ -1,7 +1,7 @@
 import Container from '../components/Container.jsx'
  import SecaoTexto from '../components/SecaoTexto.jsx'
 
- function Empresa() {
+ function Cuidados() {
  return (
  <Container>
  <SecaoTexto
@@ -13,4 +13,4 @@ import Container from '../components/Container.jsx'
  )
  }
 
- export default Empresa
+ export default Cuidados
